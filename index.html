@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISP Tech Bangladesh | Stay Connected, Stay Ahead!</title>
+<meta name="description" content="ISP Tech Bangladesh is a free knowledge hub for ISP technology, MikroTik configuration, networking, fiber optics, router & ONU setup, and troubleshooting guides for Bangladeshi network engineers and internet users.">
+<meta name="keywords" content="ISP Bangladesh, MikroTik tutorial, networking Bangladesh, fiber optics, ONU setup, router configuration, network troubleshooting, ISP technology">
+<meta name="author" content="ISP Tech Bangladesh">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://your-username.github.io/isp-tech-bangladesh/">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="ISP Tech Bangladesh | Stay Connected, Stay Ahead!">
+<meta property="og:description" content="MikroTik, networking, fiber optics and ISP technology tutorials for Bangladesh — free, ad-free, no subscription.">
+<meta property="og:url" content="https://your-username.github.io/isp-tech-bangladesh/">
+<meta property="og:locale" content="en_US">
+
+<!-- Favicon: inline SVG signal mark, no external file needed -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2E6B'/%3E%3Cpath d='M16 42c8-12 24-12 32 0' stroke='%2300C2D9' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M23 48c5-7 13-7 18 0' stroke='%23FFFFFF' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='54' r='3.2' fill='%2300C2D9'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Structured data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ISP Tech Bangladesh",
+  "url": "https://your-username.github.io/isp-tech-bangladesh/",
+  "slogan": "Stay Connected, Stay Ahead!",
+  "areaServed": "Bangladesh",
+  "email": "isptechbangladesh@gmail.com",
+  "telephone": "+8801905870119",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dhaka",
+    "addressCountry": "BD"
+  },
+  "sameAs": ["https://www.facebook.com/ISPTechBangladesh"],
+  "knowsAbout": ["ISP Technology", "MikroTik", "Networking", "Fiber Optics", "Router Configuration", "Network Troubleshooting"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a href="#top" class="brand" aria-label="ISP Tech Bangladesh home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="36" height="36">
+          <rect width="64" height="64" rx="14" fill="#0B2E6B"/>
+          <path d="M16 42c8-12 24-12 32 0" stroke="#00C2D9" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M23 48c5-7 13-7 18 0" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="32" cy="54" r="3.2" fill="#00C2D9"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">ISP Tech <strong>Bangladesh</strong></span>
+        <span class="brand-slogan">Stay Connected, Stay Ahead!</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#isp-technology" class="nav-link">ISP Technology</a></li>
+        <li><a href="#mikrotik" class="nav-link">MikroTik Tutorials</a></li>
+        <li><a href="#networking" class="nav-link">Networking</a></li>
+        <li><a href="#fiber-optics" class="nav-link">Fiber Optics</a></li>
+        <li><a href="#router-onu" class="nav-link">Router &amp; ONU Setup</a></li>
+        <li><a href="#troubleshooting" class="nav-link">Troubleshooting</a></li>
+        <li><a href="#news" class="nav-link">Technology News</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <form class="search-form" role="search" id="searchForm">
+        <label for="siteSearch" class="sr-only">Search tutorials and news</label>
+        <input type="search" id="siteSearch" placeholder="Search tutorials, news, topics…" autocomplete="off">
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+    </nav>
+  </div>
+  <div id="searchResultsBar" class="search-results-bar" hidden>
+    <span id="searchResultsText"></span>
+    <button id="clearSearch" type="button">Clear search ✕</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HOME / HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Bangladesh's ISP &amp; Networking Knowledge Hub</p>
+        <h1>Stay Connected,<br><span class="accent-text">Stay Ahead!</span></h1>
+        <p class="hero-lead">ISP Tech Bangladesh brings local internet service providers, network engineers and curious users clear, practical guides on MikroTik, fiber optics, router &amp; ONU setup and everyday troubleshooting — free, ad-free, and built for the way networks actually run in Bangladesh.</p>
+        <div class="hero-actions">
+          <a href="#mikrotik" class="btn btn-primary">Browse MikroTik Tutorials</a>
+          <a href="#about" class="btn btn-ghost">Learn About Us</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>100%</strong><span>Free access, always</span></li>
+          <li><strong>0</strong><span>Ads or subscriptions</span></li>
+          <li><strong>10</strong><span>Topic sections to explore</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 420" class="signal-art">
+          <circle cx="210" cy="260" r="6" fill="#00C2D9"/>
+          <path class="ring ring-1" d="M150 260a60 60 0 0 1 120 0" />
+          <path class="ring ring-2" d="M110 260a100 100 0 0 1 200 0" />
+          <path class="ring ring-3" d="M70 260a140 140 0 0 1 280 0" />
+          <g class="data-node" transform="translate(60,80)">
+            <rect width="54" height="38" rx="8" fill="#0B2E6B"/>
+            <circle cx="16" cy="19" r="4" fill="#00C2D9"/>
+            <circle cx="30" cy="19" r="4" fill="#fff" opacity=".6"/>
+            <circle cx="44" cy="19" r="4" fill="#fff" opacity=".6"/>
+          </g>
+          <g class="data-node" transform="translate(300,60)">
+            <rect width="54" height="38" rx="8" fill="#0B2E6B"/>
+            <circle cx="16" cy="19" r="4" fill="#fff" opacity=".6"/>
+            <circle cx="30" cy="19" r="4" fill="#00C2D9"/>
+            <circle cx="44" cy="19" r="4" fill="#fff" opacity=".6"/>
+          </g>
+          <g class="data-node" transform="translate(300,310)">
+            <rect width="54" height="38" rx="8" fill="#0B2E6B"/>
+            <circle cx="16" cy="19" r="4" fill="#fff" opacity=".6"/>
+            <circle cx="30" cy="19" r="4" fill="#fff" opacity=".6"/>
+            <circle cx="44" cy="19" r="4" fill="#00C2D9"/>
+          </g>
+          <line x1="87" y1="99" x2="190" y2="245" stroke="#9fc2ea" stroke-width="2" stroke-dasharray="4 5"/>
+          <line x1="327" y1="99" x2="222" y2="245" stroke="#9fc2ea" stroke-width="2" stroke-dasharray="4 5"/>
+          <line x1="327" y1="310" x2="222" y2="265" stroke="#9fc2ea" stroke-width="2" stroke-dasharray="4 5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT US ============ -->
+  <section id="about" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow">About Us</p>
+      <h2>A practical knowledge base, built for Bangladesh's network</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>ISP Tech Bangladesh exists for one reason: internet service in Bangladesh is run by thousands of small and mid-sized ISPs, and the engineers keeping that network alive deserve clear, local, jargon-free guidance — not scattered forum posts or paywalled courses.</p>
+          <p>We write about the technology that actually sits inside a Bangladeshi ISP's network: MikroTik routers, PPPoE and bandwidth management, GPON fiber lines, ONU and CPE setup, and the troubleshooting steps that solve real customer complaints. Everything here is written to be read once and used immediately.</p>
+          <p>This site has no ads, no paid tiers and no sign-up wall. If it helps you keep a network running or a customer connected, it has done its job.</p>
+        </div>
+        <ul class="value-list">
+          <li><strong>Practical first</strong> — every guide ends in a working configuration, not just theory.</li>
+          <li><strong>Local context</strong> — written around the hardware and conditions common in Bangladeshi ISP networks.</li>
+          <li><strong>Always free</strong> — no ads, no subscriptions, no gated content.</li>
+          <li><strong>Kept current</strong> — tutorials and news are reviewed as technology changes.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ISP TECHNOLOGY ============ -->
+  <section id="isp-technology" class="section">
+    <div class="section-inner">
+      <p class="eyebrow">ISP Technology</p>
+      <h2>What runs inside a modern ISP network</h2>
+      <p class="section-lead">An overview of the core systems that carry internet service from the backbone to a customer's router.</p>
+
+      <div class="card-grid">
+        <article class="info-card searchable" data-tags="bandwidth management pcq queue mikrotik isp">
+          <h3>Bandwidth Management</h3>
+          <p>How ISPs shape, queue and fairly distribute bandwidth across customers using tools like Simple Queues, PCQ and HTB on MikroTik RouterOS.</p>
+        </article>
+        <article class="info-card searchable" data-tags="pppoe authentication radius billing isp">
+          <h3>PPPoE &amp; Subscriber Authentication</h3>
+          <p>Why most Bangladeshi ISPs use PPPoE for authentication and billing, and how RADIUS integrates with user management systems.</p>
+        </article>
+        <article class="info-card searchable" data-tags="cgnat ipv4 ip address isp network">
+          <h3>CGNAT &amp; IP Addressing</h3>
+          <p>How Carrier-Grade NAT lets ISPs serve many customers on limited public IPv4 addresses, and what it means for port forwarding.</p>
+        </article>
+        <article class="info-card searchable" data-tags="bgp routing backbone transit isp">
+          <h3>Routing &amp; Transit</h3>
+          <p>An introduction to how ISPs connect to upstream bandwidth providers and route traffic efficiently across their network.</p>
+        </article>
+        <article class="info-card searchable" data-tags="vlan network segmentation olt gpon isp">
+          <h3>Network Segmentation</h3>
+          <p>Using VLANs and subnetting to separate customer traffic, management access and backbone links for a stable network.</p>
+        </article>
+        <article class="info-card searchable" data-tags="olt gpon pon fiber isp technology">
+          <h3>OLT &amp; GPON Backbone</h3>
+          <p>How Optical Line Terminals distribute fiber service to hundreds of ONUs over a single PON network.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MIKROTIK TUTORIALS ============ -->
+  <section id="mikrotik" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow">Tutorials</p>
+      <h2>MikroTik Tutorials</h2>
+      <p class="section-lead">Step-by-step RouterOS configuration guides, from first login to advanced queue management.</p>
+
+      <div class="card-grid tutorial-grid">
+        <article class="tutorial-card searchable" data-tags="mikrotik winbox first setup router beginner">
+          <span class="tag">Beginner</span>
+          <h3>First-Time MikroTik Router Setup via Winbox</h3>
+          <p>Connect to a new RouterOS device, set the admin password, and configure a basic internet-ready setup.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="mikrotik pppoe server client configuration">
+          <span class="tag">PPPoE</span>
+          <h3>Configuring a PPPoE Server on MikroTik</h3>
+          <p>Set up PPPoE server, profiles and secrets for subscriber authentication on your ISP network.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="mikrotik queue bandwidth pcq simple queue">
+          <span class="tag">Bandwidth</span>
+          <h3>Simple Queues vs Queue Trees for Bandwidth Control</h3>
+          <p>Understand when to use Simple Queues and when a Queue Tree with PCQ gives fairer results.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="mikrotik firewall security rules nat">
+          <span class="tag">Security</span>
+          <h3>Essential Firewall Rules for a MikroTik Router</h3>
+          <p>A practical firewall baseline to protect your router and customers from common network abuse.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="mikrotik hotspot wifi voucher setup">
+          <span class="tag">Hotspot</span>
+          <h3>Setting Up a MikroTik Hotspot with Vouchers</h3>
+          <p>Build a voucher-based Wi-Fi hotspot for shops, hostels or public Wi-Fi points.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="mikrotik backup restore configuration export">
+          <span class="tag">Maintenance</span>
+          <h3>Backing Up and Restoring RouterOS Configuration</h3>
+          <p>Protect your configuration with scheduled backups and safe export/import practices.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NETWORKING ============ -->
+  <section id="networking" class="section">
+    <div class="section-inner">
+      <p class="eyebrow">Fundamentals</p>
+      <h2>Networking</h2>
+      <p class="section-lead">Core networking concepts every ISP technician and IT learner in Bangladesh should know.</p>
+
+      <div class="card-grid tutorial-grid">
+        <article class="tutorial-card searchable" data-tags="networking subnetting ip addressing basics">
+          <span class="tag">Fundamentals</span>
+          <h3>Subnetting Explained for Real Networks</h3>
+          <p>A clear walkthrough of subnet masks, CIDR notation and how to plan address space for a growing network.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="vlan trunk switch networking configuration">
+          <span class="tag">Switching</span>
+          <h3>VLANs and Trunking on Managed Switches</h3>
+          <p>Separate traffic types and secure your LAN using VLANs across switches and routers.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="dns dhcp networking services">
+          <span class="tag">Services</span>
+          <h3>How DNS and DHCP Keep a Network Running</h3>
+          <p>What happens behind the scenes every time a device joins your network and loads a website.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="osi model tcp ip networking theory">
+          <span class="tag">Theory</span>
+          <h3>The OSI Model, Without the Confusion</h3>
+          <p>A practical, example-driven explanation of the OSI layers and where real ISP equipment fits in.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FIBER OPTICS ============ -->
+  <section id="fiber-optics" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow">Physical Layer</p>
+      <h2>Fiber Optics</h2>
+      <p class="section-lead">Understanding the glass, light and hardware that carries Bangladesh's internet traffic.</p>
+
+      <div class="card-grid tutorial-grid">
+        <article class="tutorial-card searchable" data-tags="fiber optic cable types single mode multi mode">
+          <span class="tag">Basics</span>
+          <h3>Single-Mode vs Multi-Mode Fiber</h3>
+          <p>Why ISPs almost always use single-mode fiber, and where multi-mode still makes sense.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="fiber splicing fusion splicer loss">
+          <span class="tag">Installation</span>
+          <h3>Fiber Splicing: Fusion vs Mechanical</h3>
+          <p>A look at splicing methods, typical signal loss, and when each approach is appropriate.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="gpon pon olt ftth fiber network">
+          <span class="tag">GPON</span>
+          <h3>How GPON Delivers Fiber to the Home</h3>
+          <p>The journey of light from an OLT at the ISP to an ONU inside a customer's home.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+        <article class="tutorial-card searchable" data-tags="fiber power meter otdr testing loss measurement">
+          <span class="tag">Testing</span>
+          <h3>Reading a Power Meter and OTDR Result</h3>
+          <p>How to interpret optical power readings to diagnose a weak or failing fiber link.</p>
+          <a href="#contact" class="card-link">Request full guide →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROUTER & ONU SETUP ============ -->
+  <section id="router-onu" class="section">
+    <div class="section-inner">
+      <p class="eyebrow">Hands-On Guides</p>
+      <h2>Router &amp; ONU Setup</h2>
+      <p class="section-lead">Getting customer-premises equipment online correctly, the first time.</p>
+
+      <div class="steps-list">
+        <div class="step searchable" data-tags="onu setup fiber installation">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>Connect and Power the ONU</h3>
+            <p>Mount the ONU, connect the incoming fiber pigtail, and confirm the PON/LOS light shows a stable signal before continuing.</p>
+          </div>
+        </div>
+        <div class="step searchable" data-tags="onu registration olt binding">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>Register the ONU on the OLT</h3>
+            <p>Bind the ONU's serial number or MAC address to the correct OLT port and service profile so it receives a signal.</p>
+          </div>
+        </div>
+        <div class="step searchable" data-tags="router pppoe credentials setup">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>Configure the Router's WAN</h3>
+            <p>Set the router's WAN interface to PPPoE (or the ISP's chosen method) and enter the subscriber's credentials.</p>
+          </div>
+        </div>
+        <div class="step searchable" data-tags="wifi ssid password router configuration">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>Set Up Wi-Fi and LAN</h3>
+            <p>Choose a secure SSID and password, enable WPA2/WPA3, and confirm LAN devices receive a working IP address.</p>
+          </div>
+        </div>
+        <div class="step searchable" data-tags="speed test verification router onu">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <h3>Verify the Connection</h3>
+            <p>Run a speed test, check for packet loss, and confirm the subscribed bandwidth matches what's delivered.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TROUBLESHOOTING ============ -->
+  <section id="troubleshooting" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow">Fix It Yourself</p>
+      <h2>Troubleshooting</h2>
+      <p class="section-lead">Answers to the most common issues ISP technicians and customers run into.</p>
+
+      <div class="accordion" id="accordion">
+        <div class="accordion-item searchable" data-tags="no internet light off troubleshooting onu">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Internet is down but the ONU light is on — what next?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Check the PON/LOS light first — if it's red or blinking, the fiber signal itself is lost upstream. If PON is stable, log into the router and check whether the PPPoE connection is active; a failed PPPoE login usually points to a credentials or RADIUS issue rather than the physical line.</p>
+          </div>
+        </div>
+        <div class="accordion-item searchable" data-tags="slow speed bandwidth troubleshooting">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Why is the connection much slower than the subscribed package?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Confirm the queue settings on the MikroTik router match the subscriber's package, rule out Wi-Fi interference by testing on a wired connection, and check for high CPU or interface errors on the router during peak hours.</p>
+          </div>
+        </div>
+        <div class="accordion-item searchable" data-tags="intermittent disconnect troubleshooting pppoe">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>The connection keeps dropping every few minutes</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Intermittent PPPoE drops are often caused by MTU mismatches, a failing fiber splice with marginal signal loss, or overlapping IP/VLAN assignments. Check router logs for repeated PPPoE "terminate" events to narrow down the cause.</p>
+          </div>
+        </div>
+        <div class="accordion-item searchable" data-tags="wifi not working router troubleshooting">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Wi-Fi isn't reaching every room in the house</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Concrete walls and distance are the most common causes in Bangladeshi apartments. Try a less congested Wi-Fi channel, reposition the router centrally, or add a second access point in repeater or mesh mode for full coverage.</p>
+          </div>
+        </div>
+        <div class="accordion-item searchable" data-tags="router unresponsive reset troubleshooting">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>The router is unresponsive and won't open its admin page</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Power-cycle the router first. If it still won't respond, connect directly via Ethernet and try the default gateway IP. As a last resort, a factory reset will restore access, but remember this erases custom configuration — back up settings beforehand when possible.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNOLOGY NEWS ============ -->
+  <section id="news" class="section">
+    <div class="section-inner">
+      <p class="eyebrow">Technology News</p>
+      <h2>Latest in ISP &amp; Networking Technology</h2>
+      <p class="section-lead">Short updates on technology relevant to ISPs and network engineers. Add your own posts here as they happen.</p>
+
+      <div class="card-grid news-grid">
+        <article class="news-card searchable" data-tags="news fiber expansion bangladesh">
+          <time datetime="2026-01">January 2026</time>
+          <h3>Fiber-to-the-Home Continues to Expand Across Bangladesh</h3>
+          <p>More residential areas are shifting from copper and wireless last-mile connections to GPON fiber for better reliability and speed.</p>
+        </article>
+        <article class="news-card searchable" data-tags="news mikrotik routeros update">
+          <time datetime="2026-01">January 2026</time>
+          <h3>Keeping RouterOS Up to Date Matters More Than Ever</h3>
+          <p>Regular firmware updates patch security vulnerabilities and improve queue performance — a simple habit many small ISPs still skip.</p>
+        </article>
+        <article class="news-card searchable" data-tags="news ipv6 adoption isp">
+          <time datetime="2026-01">January 2026</time>
+          <h3>IPv6 Adoption Among Local ISPs Is Slowly Increasing</h3>
+          <p>As public IPv4 addresses grow scarcer, more ISPs are testing dual-stack IPv6 deployments alongside CGNAT.</p>
+        </article>
+        <article class="news-card searchable" data-tags="news wifi 6 7 standard">
+          <time datetime="2026-01">January 2026</time>
+          <h3>Wi-Fi 6 Routers Are Becoming the New Standard</h3>
+          <p>Newer customer-premises routers increasingly ship with Wi-Fi 6 support, improving performance in crowded households.</p>
+        </article>
+      </div>
+      <p class="news-note">This section is written and updated by ISP Tech Bangladesh — edit <code>index.html</code> to add your own news items at any time.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT US ============ -->
+  <section id="contact" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow">Get In Touch</p>
+      <h2>Contact Us</h2>
+      <p class="section-lead">Have a question, correction, or a topic you'd like covered? Reach out.</p>
+
+      <div class="contact-grid">
+        <div class="contact-details">
+          <h3>Contact details</h3>
+          <ul class="contact-list">
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:isptechbangladesh@gmail.com">isptechbangladesh@gmail.com</a>
+            </li>
+            <li>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+8801905870119">+880 1905-870119</a>
+            </li>
+            <li>
+              <strong>Location</strong>
+              <span>Dhaka, Bangladesh</span>
+            </li>
+            <li>
+              <strong>Facebook Page</strong>
+              <a href="https://www.facebook.com/ISPTechBangladesh" target="_blank" rel="noopener">facebook.com/ISPTechBangladesh</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Send a message</h3>
+          <label for="cName">Name</label>
+          <input type="text" id="cName" name="name" required>
+
+          <label for="cEmail">Your Email</label>
+          <input type="email" id="cEmail" name="email" required>
+
+          <label for="cSubject">Subject</label>
+          <input type="text" id="cSubject" name="subject" required>
+
+          <label for="cMessage">Message</label>
+          <textarea id="cMessage" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note">This form opens your email app with the message pre-filled — set your real address in <code>script.js</code> (look for <code>CONTACT_EMAIL</code>) for it to work.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-name">ISP Tech <strong>Bangladesh</strong></span>
+      <p>Stay Connected, Stay Ahead!</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#about">About Us</a>
+      <a href="#mikrotik">Tutorials</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.facebook.com/ISPTechBangladesh" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+    <p class="footer-copy">© <span id="year"></span> ISP Tech Bangladesh. All content free to read, always.</p>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
